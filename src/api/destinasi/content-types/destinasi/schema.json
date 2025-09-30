@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "destinasis",
+  "info": {
+    "singularName": "destinasi",
+    "pluralName": "destinasis",
+    "displayName": "Destinasi"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "picture": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Description": {
+      "type": "text"
+    }
+  }
+}
